@@ -1,0 +1,28 @@
+{
+  "name": "real-estate-listings",
+  "displayName": "Real Estate Listings",
+  "version": "1.0.0",
+  "description": "20 read-only real estate tools for AI agents: Zillow homes, rentals and property records, Realtor.com, Redfin, RentCafe, Zumper, PadMapper, HotPads, Apartments.com, Craigslist, Kijiji, Airbnb, ImmoScout24, Immowelt, Otodom, Imovirtual, Boligsiden, Property Finder and Zonaprop. Hosted remote MCP server on MCPize, Free 50 calls/mo, Pro $9/1,063 calls, Business $29/3,427 calls.",
+  "homepage": "https://mcpize.com/mcp/real-estate-listings",
+  "repository": "https://github.com/benthepythondev00/real-estate-listings",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://github.com/benthepythondev00"
+  },
+  "keywords": [
+    "real estate",
+    "property listings",
+    "zillow",
+    "realtor.com",
+    "redfin",
+    "rentcafe",
+    "zumper",
+    "padmapper",
+    "hotpads",
+    "apartments.com",
+    "craigslist",
+    "airbnb",
+    "rentals",
+    "remote mcp"
+  ]
+}
