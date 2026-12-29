@@ -1,0 +1,8 @@
+{
+  "server": "real-estate-listings",
+  "endpoint": "https://real-estate-listings.mcpize.run/mcp",
+  "tool": "search_padmapper_rentals",
+  "arguments": null,
+  "captured_at": "2026-12-27",
+  "source": "MCPize listing long description (https://mcpize.com/mcp/real-estate-listings), read 2026-12-29"
+}

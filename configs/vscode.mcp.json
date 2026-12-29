@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "mcpize-api-key",
+      "description": "MCPize API key for Real Estate Listings: Zillow, Realtor.com, Redfin & RentCafe",
+      "password": true
+    }
+  ],
+  "servers": {
+    "real-estate-listings": {
+      "type": "http",
+      "url": "https://real-estate-listings.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:mcpize-api-key}"
+      }
+    }
+  }
+}

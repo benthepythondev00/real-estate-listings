@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "real-estate-listings",
+      "server_url": "https://real-estate-listings.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MCPIZE_API_KEY"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Get details for 3750 N Pittsburgh Ave, Chicago"
+}

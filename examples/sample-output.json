@@ -1,0 +1,28 @@
+{
+  "source": "padmapper.com",
+  "scraped_at": "2026-12-27T20:35:35.247789+00:00",
+  "listing_id": 56558283,
+  "url": "https://www.padmapper.com/buildings/p1146257/northlink-apartments-at-11244-greenwood-avenue-north-seattle-wa-98133",
+  "name": "Northlink Apartments",
+  "address": "11244 Greenwood Avenue North, Seattle, WA 98133",
+  "neighborhood": "Bitter Lake",
+  "price_min": 1895,
+  "price_max": 2095,
+  "beds_min": 2,
+  "beds_max": 2,
+  "baths_min": 1,
+  "baths_max": 1,
+  "property_type": "Apartment",
+  "amenities": [
+    "Dishwasher",
+    "In-Unit Laundry"
+  ],
+  "pets_allowed": [
+    "Dogs",
+    "Cats"
+  ],
+  "phone": "(425) 363-0473",
+  "brokerage_name": "Pacific Crest Real Estate, LLC",
+  "image_count": 10,
+  "lead_score": 44
+}

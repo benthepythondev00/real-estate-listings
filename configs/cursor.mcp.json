@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "real-estate-listings": {
+      "url": "https://real-estate-listings.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MCPIZE_API_KEY"
+      }
+    }
+  }
+}
